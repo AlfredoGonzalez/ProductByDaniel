@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product by Daniel · Daniel Avilés</title>
+<meta name="description" content="Daniel Avilés ayuda a fundadores y equipos de tecnología a destrabar su producto, ordenar sus pagos y hacer crecer su operación.">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="halo" id="halo" aria-hidden="true"></div>
+
+<!-- La cara: una sola pieza que se mueve con el scroll (ver js/app.js) -->
+<div class="cara" id="cara" aria-hidden="true">
+  <div class="cara-brillo"></div>
+  <div class="cara-caja">
+    <img class="cara-img" src="assets/cara.png" alt="" width="800" height="1000" decoding="async">
+    <span class="ojo ojo-izq"><span class="ojo-blanco"></span><span class="iris"><span class="pupila"></span></span><span class="parpado"></span></span>
+    <span class="ojo ojo-der"><span class="ojo-blanco"></span><span class="iris"><span class="pupila"></span></span><span class="parpado"></span></span>
+  </div>
+</div>
+
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="#inicio" aria-label="Product by Daniel, volver al inicio">
+    <span class="marca-hueco"></span>
+    <span class="marca-texto">Product by Daniel</span>
+  </a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#reto">El reto</a>
+    <a href="#experiencia">Mi experiencia</a>
+    <a href="#proceso">Cómo trabajo</a>
+    <a href="#entregables">Qué recibes</a>
+    <a href="#pagos">Pagos</a>
+    <a class="boton boton-chico" href="#contacto">Hablemos</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <!-- 1. INICIO -->
+  <section class="inicio" id="inicio">
+    <div class="envoltura inicio-grid">
+      <div class="inicio-texto">
+        <p class="sobretitulo">Product by Daniel · Tecnología, pagos y operación</p>
+        <h1>¿Tu producto lleva meses atorado y <em>todo pasa por ti</em>?</h1>
+        <p class="entrada">Soy Daniel Avilés. Ayudo a fundadores y equipos a ordenar su producto, sus pagos y su operación, para que dejen de apagar incendios y vuelvan a decidir con calma. Con respaldo técnico real, no solo con consejos.</p>
+        <div class="acciones">
+          <a class="boton" href="#contacto">Quiero una primera charla</a>
+          <a class="boton boton-fantasma" href="#proceso">Ver cómo trabajo</a>
+        </div>
+        <ul class="sellos" aria-label="Credenciales">
+          <li><b>Empresas donde trabajé</b>Clip, Treinta y Kubo</li>
+          <li><b>Especialidad</b>Pagos a terceros y conciliación</li>
+          <li><b>Respaldo técnico</b>Alianza con CleverCloud</li>
+          <li><b>Estudios</b>Maestría en TI y Administración, ITAM</li>
+        </ul>
+      </div>
+    </div>
+    <a class="bajar" href="#reto" aria-label="Seguir bajando"><span></span></a>
+  </section>
+
+  <!-- 2. EL RETO (dolor) -->
+  <section class="seccion reto" id="reto">
+    <div class="envoltura">
+      <p class="sobretitulo">El reto</p>
+      <h2>Si algo de esto te suena, no estás solo</h2>
+      <p class="subtitulo">Les pasa a casi todas las empresas que crecen rápido. Y casi nunca es culpa de nadie: es que nadie ha tenido tiempo de parar y mirar todo junto.</p>
+      <div class="dolores">
+        <article class="dolor reveal">
+          <span class="dolor-num">01</span>
+          <h3>Todo depende de ti</h3>
+          <p>Sigues decidiendo qué se construye primero y cómo funciona cada flujo técnico. Mientras tanto, vender se vuelve más lento y tú no tienes un respiro.</p>
+        </article>
+        <article class="dolor reveal">
+          <span class="dolor-num">02</span>
+          <h3>Ventas e ingeniería no se entienden</h3>
+          <p>Tu equipo técnico trabaja a ciegas. Lo que pide el mercado y lo que la plataforma puede hacer no se encuentran, y cada semana se nota más.</p>
+        </article>
+        <article class="dolor reveal">
+          <span class="dolor-num">03</span>
+          <h3>Los pagos dan miedo</h3>
+          <p>Conexiones con bancos complicadas, pagos que se rompen o cuentas que se cuadran a mano. Todo eso cuesta tiempo y dinero cada día.</p>
+        </article>
+      </div>
+      <p class="cierre-reto reveal">Hay salida. Empieza por ver con claridad <strong>dónde se está atorando todo</strong>.</p>
+    </div>
+  </section>
+
+  <!-- 3. MI EXPERIENCIA (se hace a un lado cuando baja la cara) -->
+  <section class="seccion experiencia" id="experiencia">
+    <div class="envoltura">
+      <p class="sobretitulo">Mi experiencia</p>
+      <h2>Ya estuve donde estás</h2>
+      <p class="subtitulo">Más de diez años dirigiendo producto, operación, cumplimiento de normas y pagos en empresas de tecnología que crecían muy rápido.</p>
+    </div>
+
+    <div class="envoltura-fila">
+      <h3 class="grupo">Servicios financieros y empresas en crecimiento</h3>
+      <div class="fila"><div class="fila-izq"><strong>Clip</strong></div><div class="fila-der">Riesgo y pagos</div></div>
+      <div class="fila"><div class="fila-izq"><strong>Treinta</strong></div><div class="fila-der">Producto de pagos y terminal de cobro</div></div>
+      <div class="fila"><div class="fila-izq"><strong>Kubo Financiero</strong></div><div class="fila-der">Producto sénior: alta de clientes y pagos a terceros</div></div>
+      <div class="fila"><div class="fila-izq"><strong>Amazon</strong></div><div class="fila-der">Gerencia de programas de crédito</div></div>
+
+      <h3 class="grupo">Empresas grandes, normas y datos</h3>
+      <div class="fila"><div class="fila-izq"><strong>LexisNexis / State Net</strong></div><div class="fila-der">Seguimiento legal y normativo</div></div>
+      <div class="fila"><div class="fila-izq"><strong>Thomson Reuters</strong></div><div class="fila-der">Cumplimiento y datos para empresas</div></div>
+    </div>
+
+    <div class="envoltura">
+      <p class="nota-pendiente"><span class="pendiente">Pendiente</span> Fechas, años en cada puesto y logros concretos: el sitio actual solo muestra empresa y puesto. Daniel debe confirmarlos antes de publicar.</p>
+    </div>
+  </section>
+
+  <!-- 4. CÓMO TRABAJO (la cara se vuelve logo) -->
+  <section class="seccion proceso" id="proceso">
+    <div class="envoltura">
+      <p class="sobretitulo">Cómo trabajo</p>
+      <h2>Sin sorpresas: tres pasos y siempre sabes qué sigue</h2>
+      <p class="subtitulo">No hace falta que sepas por dónde empezar. Empezamos por escucharte, luego miramos todo con calma y al final decides tú qué hacer.</p>
+
+      <ol class="flujo flujo-pasos">
+        <li class="nodo reveal">
+          <span class="nodo-num">1</span>
+          <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h32a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H22l-8 7v-7H8a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z"/><path d="M15 20h18M15 26h11"/></svg>
+          <h3>Platicamos 30 minutos</h3>
+          <p>Me cuentas qué te quita el sueño. Sin compromiso y sin tecnicismos. Si no puedo ayudarte, te lo digo.</p>
+          <span class="nodo-dato">Resultado: sabemos si tiene sentido seguir</span>
+        </li>
+        <li class="nodo reveal">
+          <span class="nodo-num">2</span>
+          <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="M30 30l11 11"/><path d="M15 21l4 4 8-8"/></svg>
+          <h3>Chequeo de producto y operación</h3>
+          <p>Un diagnóstico intenso de 3 a 4 semanas. Reviso tus procesos, tu plataforma y tus pagos, y hablo con quien haga falta.</p>
+          <span class="nodo-dato">Resultado: un informe y un plan por escrito</span>
+        </li>
+        <li class="nodo reveal">
+          <span class="nodo-num">3</span>
+          <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="6"/><circle cx="34" cy="14" r="4"/><path d="M5 38c0-6 5-10 11-10s11 4 11 10"/><path d="M30 28c6-1 12 2 13 8"/></svg>
+          <h3>Acompañamiento, si lo necesitas</h3>
+          <p>Si quieres, me sumo a tu equipo unas horas al mes como director de producto. Con ingeniería de respaldo para ejecutar.</p>
+          <span class="nodo-dato">Resultado: tu equipo avanza sin que tú seas el cuello de botella</span>
+        </li>
+      </ol>
+      <p class="nota-pendiente"><span class="pendiente">Pendiente</span> Detalle semana por semana del chequeo y formato de precios del acompañamiento: el sitio actual no los publica.</p>
+    </div>
+  </section>
+
+  <!-- 5. QUÉ RECIBES -->
+  <section class="seccion entregables" id="entregables">
+    <div class="envoltura">
+      <p class="sobretitulo">Qué recibes</p>
+      <h2>Al terminar el chequeo, no te quedas con una opinión: te quedas con documentos útiles</h2>
+      <p class="subtitulo">Un formato fijo de 3 a 4 semanas, con entrega inmediata al cerrar. Esto es lo que llevas contigo.</p>
+
+      <div class="hub">
+        <div class="hub-centro reveal">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24h8l4-10 6 20 5-14 3 4h10"/></svg>
+          <b>Chequeo de producto y operación</b>
+          <span>3 a 4 semanas</span>
+        </div>
+        <article class="entrega e1 reveal">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="3"/><path d="M15 16h18M15 24h18M15 32h10"/></svg>
+          <h3>Revisión de procesos y flujos</h3>
+          <p>Un mapa de dónde se te escapa el valor y qué conviene automatizar.</p>
+        </article>
+        <article class="entrega e2 reveal">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 38l12-14 8 8 16-20"/><path d="M32 12h10v10"/></svg>
+          <h3>Plan de trabajo claro</h3>
+          <p>Una hoja de ruta que pone de acuerdo a ingeniería con las metas del negocio.</p>
+        </article>
+        <article class="entrega e3 reveal">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="12" width="38" height="24" rx="3"/><circle cx="24" cy="24" r="5"/><path d="M11 18v1M37 29v1"/></svg>
+          <h3>Revisión de cómo se mueve tu dinero</h3>
+          <p>Análisis de tus conexiones con bancos, tus plataformas de cobro y tus sistemas de pagos a terceros.</p>
+        </article>
+        <article class="entrega e4 reveal">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5l16 6v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/><path d="M17 24l5 5 9-10"/></svg>
+          <h3>Revisión técnica a fondo <small>(opcional)</small></h3>
+          <p>Cuánta deuda técnica tienes y cómo preparar una ronda de inversión, con el respaldo de CleverCloud.</p>
+        </article>
+      </div>
+      <div class="acciones centro">
+        <a class="boton" href="#contacto">Solicitar el chequeo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PAGOS -->
+  <section class="seccion pagos" id="pagos">
+    <div class="envoltura">
+      <p class="sobretitulo">Pagos</p>
+      <h2>Que el dinero llegue a donde debe y las cuentas cuadren solas</h2>
+      <p class="subtitulo">Mi especialidad: conectar tu plataforma con los bancos para pagar a proveedores, entregar créditos o hacer pagos masivos, y que cada movimiento se concilie en el momento.</p>
+
+      <div class="dos">
+        <article class="bloque reveal">
+          <h3>Conexión con bancos para pagos a terceros</h3>
+          <p>Conexiones directas con SPEI, cámaras de compensación y pasarelas bancarias, para pagos a proveedores, entrega de créditos y pagos masivos.</p>
+          <span class="etiqueta">Hecho en Clip, Treinta y Kubo</span>
+        </article>
+        <article class="bloque reveal">
+          <h3>Cuentas que se cuadran por eventos</h3>
+          <p>Una forma de construir tu sistema para que cada aviso del banco actualice la contabilidad y el saldo al instante, sin hojas de cálculo.</p>
+          <span class="etiqueta">Basado en mi tesis de maestría (ITAM)</span>
+        </article>
+      </div>
+
+      <figure class="diagrama reveal">
+        <figcaption>Así viaja un pago, de principio a fin <span class="ilustrativo">(esquema ilustrativo)</span></figcaption>
+        <ol class="flujo flujo-pago">
+          <li class="nodo">
+            <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="9" width="34" height="26" rx="3"/><path d="M17 41h14M24 35v6"/></svg>
+            <h4>Tu plataforma</h4><p>Ordena el pago</p>
+          </li>
+          <li class="nodo">
+            <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18L24 7l19 11z"/><path d="M10 18v16M19 18v16M29 18v16M38 18v16M6 40h36"/></svg>
+            <h4>El banco</h4><p>Recibe y envía por SPEI</p>
+          </li>
+          <li class="nodo">
+            <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 34V22a12 12 0 0 1 24 0v12l4 4H8z"/><path d="M20 42a4 4 0 0 0 8 0"/></svg>
+            <h4>Llega un aviso</h4><p>El banco confirma el movimiento</p>
+          </li>
+          <li class="nodo">
+            <svg class="nodo-icono" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M15 25l6 6 12-13"/></svg>
+            <h4>Cuentas cuadradas</h4><p>La conciliación se hace sola</p>
+          </li>
+        </ol>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 7. ACOMPAÑAMIENTO -->
+  <section class="seccion servicio" id="servicio">
+    <div class="envoltura">
+      <p class="sobretitulo">Acompañamiento</p>
+      <h2>Un director de producto a tiempo parcial, sin contratar a uno de planta</h2>
+      <p class="subtitulo">Tienes a alguien que dirige el rumbo y, a la vez, un equipo técnico que ayuda a ejecutarlo.</p>
+      <div class="dos">
+        <article class="bloque reveal">
+          <span class="etiqueta">Estrategia y dirección</span>
+          <h3>Orden en producto y operación</h3>
+          <ul class="lista">
+            <li>Fundadores e ingeniería, por fin de acuerdo</li>
+            <li>Diseño de los flujos de pago y de cómo cobras</li>
+            <li>Hojas de ruta ágiles, con prioridades claras</li>
+            <li>Ciclos de trabajo, indicadores y mejora de procesos</li>
+          </ul>
+        </article>
+        <article class="bloque reveal">
+          <span class="etiqueta">Ejecución técnica real · CleverCloud</span>
+          <h3>Manos para construir</h3>
+          <ul class="lista">
+            <li>Programas y automatizaciones hechos a tu medida</li>
+            <li>Ayuda técnica inmediata en lanzamientos complicados</li>
+            <li>Menos riesgos técnicos y de infraestructura</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. HABILIDADES Y CASOS (pendiente) -->
+  <section class="seccion habilidades" id="habilidades">
+    <div class="envoltura">
+      <p class="sobretitulo">Lo que sé hacer</p>
+      <h2>Habilidades y casos reales</h2>
+      <ul class="chips" aria-label="Temas en los que trabajo">
+        <li>Pagos a terceros</li><li>SPEI</li><li>Conciliación por eventos</li><li>Hojas de ruta de producto</li>
+        <li>Indicadores</li><li>Procesos y automatización</li><li>Cumplimiento de normas</li><li>Preparación de inversión</li>
+      </ul>
+      <div class="dos">
+        <p class="nota-pendiente"><span class="pendiente">Pendiente</span> Lista final de habilidades: el sitio actual no la tiene. Los temas de arriba salen de sus textos; Daniel debe validarlos.</p>
+        <p class="nota-pendiente"><span class="pendiente">Pendiente</span> Casos de clientes y testimonios (antes, después, resultado): no existen en el sitio actual y no se inventaron.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CONTACTO -->
+  <section class="seccion contacto" id="contacto">
+    <div class="envoltura contacto-caja">
+      <h2>¿Listo para destrabar tu operación y tus pagos?</h2>
+      <p class="subtitulo">Hablemos 30 minutos, sin compromiso, sobre lo que hoy te está frenando. O escríbeme directo a <a href="mailto:daniel@productbydaniel.com?subject=Diagn%C3%B3stico%20Product%20%26%20Ops%20Health%20Check">daniel@productbydaniel.com</a>.</p>
+      <div class="acciones centro">
+        <a class="boton" href="mailto:daniel@productbydaniel.com?subject=Diagn%C3%B3stico%20Product%20%26%20Ops%20Health%20Check">Escribir a Daniel</a>
+        <button class="boton boton-fantasma" id="copiar" type="button" data-correo="daniel@productbydaniel.com">Copiar correo</button>
+      </div>
+      <p class="aviso-copiado" id="aviso" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="envoltura pie-caja">
+    <p>© 2026 productbydaniel.com · Daniel Avilés. Todos los derechos reservados.</p>
+    <p class="pie-enlaces">
+      <a href="https://www.linkedin.com/in/daniel-aviles-b3a53239/" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="#inicio">Volver arriba</a>
+    </p>
+  </div>
+</footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
