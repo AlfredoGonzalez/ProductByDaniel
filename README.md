@@ -2,6 +2,7 @@
 
 Sitio estático (HTML + CSS + JS, sin dependencias; solo la tipografía Inter de Google Fonts). Solo en español.
 Abre `index.html` o sirve la carpeta con cualquier servidor estático.
+Publicado con GitHub Pages: https://alfredogonzalez.github.io/ProductByDaniel/
 
 ## Interacción
 - La cara sube y baja con el scroll (claves de posición en `js/app.js`, función `medir`).
