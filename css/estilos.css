@@ -30,18 +30,18 @@ ul,ol{margin:0;padding:0;list-style:none}
 .halo.activo{opacity:1}
 
 /* ---------- Cara ---------- */
-.cara{position:fixed;left:0;top:0;width:400px;height:500px;z-index:35;pointer-events:none;transform-origin:50% 50%;will-change:transform,opacity;
-  --piel:#c99a7a;
+.cara{position:fixed;left:0;top:0;width:400px;height:530px;z-index:35;pointer-events:none;transform-origin:50% 50%;will-change:transform,opacity;
+  --piel:#b9795c;
   /* Ojos: ajusta estos valores a la foto real (porcentajes del recorte) */
-  --ojo-ancho:15%; --ojo-y:45.5%; --ojo-izq-x:36%; --ojo-der-x:64%;
+  --ojo-ancho:15.6%; --ojo-aspecto:2.55; --ojo-y:51%; --ojo-izq-x:31.6%; --ojo-der-x:68.1%;
 }
 .cara-caja{position:absolute;inset:0}
 .cara-img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55))}
 .cara-brillo{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(var(--halo),.28),rgba(var(--halo),0) 62%);filter:blur(6px);transition:opacity .6s}
-.ojo{position:absolute;top:var(--ojo-y);width:var(--ojo-ancho);aspect-ratio:1.7;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden}
+.ojo{position:absolute;top:var(--ojo-y);width:var(--ojo-ancho);aspect-ratio:var(--ojo-aspecto);transform:translate(-50%,-50%);border-radius:50%;overflow:hidden}
 .ojo-izq{left:var(--ojo-izq-x)} .ojo-der{left:var(--ojo-der-x)}
-.ojo-blanco{position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#fbfbff 0%,#e6e8f2 70%,#c9cddd 100%);box-shadow:inset 0 3px 6px rgba(0,0,0,.28)}
-.iris{position:absolute;left:50%;top:50%;width:56%;aspect-ratio:1;margin:-28% 0 0 -28%;border-radius:50%;
+.ojo-blanco{position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#f4f6fb 0%,#dfe4ef 70%,#bfc6d8 100%);box-shadow:inset 0 3px 6px rgba(0,0,0,.28)}
+.iris{position:absolute;left:50%;top:50%;width:40%;aspect-ratio:1;margin:-20% 0 0 -20%;border-radius:50%;
   background:radial-gradient(circle at 40% 35%,#6b86c9 0%,#3a4f86 55%,#1d2a4d 100%);
   transform:translate(var(--ix,0px),var(--iy,0px))}
 .pupila{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:1;margin:-23% 0 0 -23%;border-radius:50%;background:#07080d}

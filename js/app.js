@@ -17,7 +17,7 @@
   const ojos = $$('.ojo', cara).map(el => ({ el, iris: $('.iris', el) }));
   const filas = $$('.fila');
 
-  const BASE_W = 400, BASE_H = 500;           // tamaño real del elemento; se escala con transform
+  const BASE_W = 400, BASE_H = 530;           // tamaño real del elemento; se escala con transform
   const mqReducido = matchMedia('(prefers-reduced-motion: reduce)');
   const mqMovil = matchMedia('(max-width: 760px)');
   const tactil = matchMedia('(hover: none), (pointer: coarse)').matches;
@@ -39,7 +39,7 @@
     const reto = $('#reto'), exp = $('#experiencia'), pro = $('#proceso');
     const base = movil ? Math.min(W * 0.5, H * 0.3) : Math.min(W * 0.3, H * 0.44);
 
-    const inicio = movil ? { x: W / 2, y: H * 0.07 + 64 + base * 1.25 / 2 + 6, w: base, op: 1 }
+    const inicio = movil ? { x: W / 2, y: H * 0.07 + 64 + base * (BASE_H / BASE_W) / 2 + 6, w: base, op: 1 }
                          : { x: W * 0.74, y: H * 0.52, w: base, op: 1 };
     const enReto = movil ? { x: W - base * 0.16 * 0.4 + 6, y: H * 0.5, w: base * 0.5, op: 1 }
                          : { x: W * 0.79, y: H * 0.36, w: base * 0.66, op: 1 };
@@ -111,8 +111,8 @@
       const dx = gx - cx, dy = gy - cy, dist = Math.hypot(dx, dy) || 1;
       const fuerza = Math.min(1, dist / (Math.min(W, H) * 0.35));
       const local = r.width / (esc || 1) / 1;                  // ancho del ojo en px sin escala
-      const rx = (local * 0.5) * 0.3, ry = (local / 1.7) * 0.5 * 0.34;
-      const ix = (dx / dist) * rx * fuerza, iy = (dy / dist) * ry * fuerza * 1.2;
+      const rx = local * 0.2, ry = (r.height / (esc || 1)) * 0.12;
+      const ix = (dx / dist) * rx * fuerza, iy = (dy / dist) * ry * fuerza;
       o.iris.style.setProperty('--ix', ix.toFixed(2) + 'px');
       o.iris.style.setProperty('--iy', iy.toFixed(2) + 'px');
     }

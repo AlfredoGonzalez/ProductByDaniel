@@ -23,6 +23,13 @@ a = p.parse_args()
 im = Image.open(a.entrada).convert("RGBA")
 arr = np.asarray(im).astype(np.int16)
 h, w = arr.shape[:2]
+if (arr[:, :, 3] < 10).mean() > 0.02:      # la imagen ya trae transparencia: solo recortar y ajustar tamaño
+    im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox())
+    r = a.ancho / im.width
+    im = im.resize((a.ancho, round(im.height * r)), Image.LANCZOS)
+    im.save(a.salida)
+    print(f"Ya tenía transparencia. Listo: {a.salida} ({im.width}x{im.height})")
+    raise SystemExit
 bordes = np.concatenate([arr[0, :, :3], arr[-1, :, :3], arr[:, 0, :3], arr[:, -1, :3]])
 fondo = np.median(bordes, axis=0)
 cerca = np.abs(arr[:, :, :3] - fondo).max(axis=2) <= a.tol

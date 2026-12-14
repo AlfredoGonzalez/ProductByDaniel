@@ -11,11 +11,11 @@ Abre `index.html` o sirve la carpeta con cualquier servidor estático.
 - Al llegar a "Cómo trabajo", la cara viaja arriba a la izquierda y queda como logo.
 - `prefers-reduced-motion`: sin rebote, sin suavizado ni apariciones; la cara pasa a logo sin animar.
 
-## Poner la foto real (PENDIENTE)
-La cara actual (`assets/cara.png`) es **provisional**. Para cambiarla:
+## Cambiar la foto de la cara
+La cara real ya está en `assets/cara.png` (recorte con transparencia, 800×1059). Para cambiarla por otra:
 1. `python3 herramientas/recortar_cara.py foto.webp assets/cara.png` (quita el fondo y deja transparencia; requiere Pillow y numpy).
 2. Ajusta los ojos en `css/estilos.css`, clase `.cara`: `--ojo-ancho`, `--ojo-y`, `--ojo-izq-x`, `--ojo-der-x` (porcentajes del recorte) y `--piel` (color del párpado al parpadear).
-3. Si la foto no es 4:5, cambia `BASE_W/BASE_H` en `js/app.js` y el `width/height` de `.cara`.
+3. Si la proporción cambia, ajusta `BASE_W/BASE_H` en `js/app.js` y el `width/height` de `.cara` (ahora 400×530). Los ojos usan `--ojo-aspecto` (ancho/alto).
 
 ## Pendientes de contenido (marcados en la página)
 Fechas y logros por puesto · detalle semana a semana del chequeo y precios · lista final de habilidades · casos y testimonios.
